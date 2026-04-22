@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "A library for efficient similarity search and clustering of dense vectors.",
+    "nameWithOwner": "facebookresearch/faiss",
+    "stargazerCount": 39801,
+    "updatedAt": "2026-04-22T19:39:58Z",
+    "url": "https://github.com/facebookresearch/faiss"
+  },
+  "issues": [
+    {
+      "number": 5039,
+      "title": "[Feature Request] Saving GPU-Translated States for Fast CPU-to-GPU Transfers",
+      "url": "https://github.com/facebookresearch/faiss/issues/5039"
+    },
+    {
+      "number": 5010,
+      "title": "[Performance] Prefetch for on-disk inverted list",
+      "url": "https://github.com/facebookresearch/faiss/issues/5010"
+    },
+    {
+      "number": 5002,
+      "title": "IndexIVFRaBitQFastScan: add high-accuracy LUT/accumulation path for multibit RaBitQ+ search",
+      "url": "https://github.com/facebookresearch/faiss/issues/5002"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 5139,
+      "title": "Fix broken fbcode//faiss/tests:test_contrib - test_checkpoint (test_contrib.TestBigBatchSearch)",
+      "url": "https://github.com/facebookresearch/faiss/pull/5139"
+    },
+    {
+      "number": 5138,
+      "title": "Fix PCA training bug and memory safety issues in VectorTransform.cpp",
+      "url": "https://github.com/facebookresearch/faiss/pull/5138"
+    },
+    {
+      "number": 5137,
+      "title": "Enable dynamic dispatch build on Windows (iteration on #5127)",
+      "url": "https://github.com/facebookresearch/faiss/pull/5137"
+    }
+  ]
+}
